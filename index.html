@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Discover sneakers, apparel and accessories made for the streets." />
+  <meta name="theme-color" content="#080808" />
+  <title>STRIDE DISTRICT — Built for Movement</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement">
+    <span>📦 FREE SHIPPING ON ORDERS OVER $150*</span>
+    <span class="announcement-center">🔥 NEW DROPS EVERY FRIDAY</span>
+    <span class="announcement-right">◎ STORE LOCATOR&nbsp;&nbsp; | &nbsp;&nbsp;? HELP&nbsp;&nbsp; | &nbsp;&nbsp;USD ▾</span>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Stride District home"><span>STRIDE</span><em>DISTRICT</em></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#new-arrivals">NEW ARRIVALS</a>
+      <a href="#categories" data-filter-link="Sneakers">SNEAKERS</a>
+      <a href="#categories" data-filter-link="Apparel">APPAREL</a>
+      <a href="#categories" data-filter-link="Accessories">ACCESSORIES</a>
+      <a href="#culture">BRANDS</a>
+      <a class="sale-link" href="#sale">SALE</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Search">⌕</button>
+      <button class="icon-btn" aria-label="Account" title="Account">♙</button>
+      <button class="icon-btn" id="wishlistToggle" aria-label="Wishlist">♡<span class="count" id="wishCount">0</span></button>
+      <button class="icon-btn cart-trigger" id="cartToggle" aria-label="Shopping cart">🛒<span class="count" id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <div class="search-panel" id="searchPanel">
+    <input id="searchInput" type="search" placeholder="Search sneakers, hoodies, accessories..." aria-label="Search products">
+    <button class="btn btn-orange" id="searchSubmit">SEARCH</button>
+  </div>
+
+  <main>
+    <section class="hero">
+      <div class="hero-grain"></div>
+      <div class="hero-copy">
+        <p class="eyebrow lime">OWN THE STREETS</p>
+        <h1>BUILT FOR<br><span>MOVEMENT</span></h1>
+        <p class="hero-description">Exclusive sneakers and streetwear for the culture. For the bold. For you.</p>
+        <div class="hero-buttons">
+          <a class="btn btn-orange" href="#new-arrivals">SHOP NEW ARRIVALS <b>→</b></a>
+          <a class="btn btn-outline" href="#culture">EXPLORE LOOKS <b>→</b></a>
+        </div>
+        <div class="trust-row">
+          <div><b>◇</b><span><strong>100% AUTHENTIC</strong><small>Quality first</small></span></div>
+          <div><b>↻</b><span><strong>EASY RETURNS</strong><small>14-day policy*</small></span></div>
+          <div><b>▣</b><span><strong>SECURE CHECKOUT</strong><small>Shop with confidence</small></span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=1400&q=85" alt="Streetwear sneakers in an urban setting">
+        <div class="neon-sign">STRIDE<br><i>DISTRICT</i></div>
+        <div class="hero-index">01 <span></span> 03</div>
+      </div>
+    </section>
+
+    <section class="categories section-light" id="categories">
+      <div class="section-heading">
+        <div><h2>SHOP BY CATEGORY</h2><span class="orange-swipe"></span></div>
+        <a href="#new-arrivals" class="text-link">VIEW ALL CATEGORIES →</a>
+      </div>
+      <div class="category-grid">
+        <button class="category-card" data-category="Sneakers">
+          <img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=800&q=85" alt="Sneaker">
+          <span class="category-overlay"></span><span class="category-label">SNEAKERS<small>Shop Now →</small></span>
+        </button>
+        <button class="category-card" data-category="Apparel">
+          <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=800&q=85" alt="Hoodie">
+          <span class="category-overlay"></span><span class="category-label">HOODIES<small>Shop Now →</small></span>
+        </button>
+        <button class="category-card" data-category="Accessories">
+          <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=800&q=85" alt="Cap">
+          <span class="category-overlay"></span><span class="category-label">ACCESSORIES<small>Shop Now →</small></span>
+        </button>
+        <button class="category-card" data-category="Apparel">
+          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=85" alt="Graphic t-shirt">
+          <span class="category-overlay"></span><span class="category-label">T-SHIRTS<small>Shop Now →</small></span>
+        </button>
+      </div>
+    </section>
+
+    <section class="arrivals section-dark" id="new-arrivals">
+      <div class="section-heading">
+        <div><h2>NEW ARRIVALS</h2><span class="orange-swipe"></span></div>
+        <div class="arrival-controls"><span class="result-count" id="resultCount">LATEST DROPS</span><a href="#new-arrivals" class="text-link light">VIEW ALL →</a></div>
+      </div>
+      <div class="filter-row">
+        <button class="filter-chip active" data-filter="All">ALL</button>
+        <button class="filter-chip" data-filter="Sneakers">SNEAKERS</button>
+        <button class="filter-chip" data-filter="Apparel">APPAREL</button>
+        <button class="filter-chip" data-filter="Accessories">ACCESSORIES</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="sale-banner" id="sale">
+      <div class="sale-text"><small>LIMITED TIME<br>ONLY</small><strong>UP TO <b>40%</b> OFF</strong></div>
+      <div class="sale-side"><h3>ON SELECT STYLES</h3><a class="btn btn-outline" href="#new-arrivals">SHOP THE SALE →</a></div>
+      <div class="smile-mark">×<br>⌣<br>×</div>
+    </section>
+
+    <section class="culture section-dark" id="culture">
+      <div class="culture-copy">
+        <h2>MORE THAN<br>A BRAND.<br><span>IT'S A CULTURE.</span></h2>
+        <p>Stride District is built on passion, creativity and community. Tag us in your fits with <b>#StrideDistrict</b> to be featured.</p>
+        <a href="#newsletter" class="btn btn-outline">JOIN THE DISTRICT →</a>
+      </div>
+      <div class="culture-gallery">
+        <img src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=700&q=85" alt="Streetwear editorial look">
+        <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=85" alt="Urban fashion outfit">
+        <img src="https://images.unsplash.com/photo-1528701800489-20be3c5ea6b4?auto=format&fit=crop&w=700&q=85" alt="Sneaker detail">
+        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=700&q=85" alt="Streetwear portrait">
+      </div>
+    </section>
+
+    <section class="reviews section-light">
+      <div class="section-heading">
+        <div><h2>WHAT OUR<br>CUSTOMERS SAY</h2><span class="orange-swipe"></span></div>
+      </div>
+      <div class="review-grid">
+        <article class="review-card"><b class="quote">“</b><p>Fast shipping, authentic products, and fine streetwear. Stride District never misses!</p><div class="stars">★★★★★</div><strong>JORDAN T.</strong></article>
+        <article class="review-card"><b class="quote">“</b><p>The quality is top-tier and the fits hit different. My new go-to store for everything street.</p><div class="stars">★★★★★</div><strong>MIKEL</strong></article>
+        <article class="review-card"><b class="quote">“</b><p>Love the community and the drops. Stride District is more than a store. It's a vibe.</p><div class="stars">★★★★★</div><strong>ALYSSA R.</strong></article>
+      </div>
+      <div class="brand-strip"><span>NIKE</span><span>♟</span><span>adidas</span><span>NB</span><span>SUPREME</span><span>ESSENTIALS</span></div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="newsletter">
+    <div class="footer-main">
+      <div class="footer-brand"><a class="brand" href="#"><span>STRIDE</span><em>DISTRICT</em></a><p>Premium sneakers and streetwear curated for the culture. Worldwide shipping. 100% authentic.</p><div class="socials"><a href="#" aria-label="Instagram">◎</a><a href="#" aria-label="TikTok">♪</a><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Twitter">𝕏</a></div></div>
+      <div class="newsletter"><h3>NEWSLETTER</h3><p>Join the District for early access to drops, exclusive deals, and more.</p><form id="newsletterForm"><input type="email" id="newsletterEmail" placeholder="Enter your email" required><button class="btn btn-orange">SUBSCRIBE</button></form><small id="newsletterMessage" aria-live="polite"></small></div>
+      <div class="app-promo"><h3>GET THE APP</h3><p>Exclusive drops, faster checkout, and app-only offers.</p><div class="store-badges"><span> App Store</span><span>▶ Google Play</span></div></div>
+      <div class="footer-links"><h3>SHOP</h3><a href="#new-arrivals">New Arrivals</a><a href="#categories">Sneakers</a><a href="#categories">Apparel</a><a href="#categories">Accessories</a><a href="#sale">Sale</a></div>
+      <div class="footer-links"><h3>HELP</h3><a href="#">FAQs</a><a href="#">Shipping</a><a href="#">Returns</a><a href="#">Order Tracking</a><a href="mailto:hello@stridedistrict.example">Contact Us</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Stride District. Demo storefront.</span><span><a href="#">Terms</a>　<a href="#">Privacy</a>　<a href="#">Refund Policy</a></span><span>◉ Worldwide Shipping*</span></div>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-head"><h2>YOUR BAG <span id="drawerCount">(0)</span></h2><button id="closeCart" class="close-btn" aria-label="Close cart">×</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty-cart">Your bag is currently empty.</p></div>
+    <div class="cart-footer"><div class="subtotal"><span>Subtotal</span><strong id="cartSubtotal">$0.00</strong></div><p>Shipping and taxes calculated at checkout.</p><button class="btn btn-orange checkout-btn" id="checkoutBtn">CONTINUE TO CHECKOUT →</button><small class="demo-note">Demo only — checkout is not connected to a payment provider.</small></div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
